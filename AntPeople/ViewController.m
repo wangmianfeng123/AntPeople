@@ -24,6 +24,7 @@
 - (void)viewDidLoad {
     [super viewDidLoad];
     NSLog(@"1217");
+    NSLog(@"q");
 }
 
 
